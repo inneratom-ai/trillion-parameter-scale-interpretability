@@ -1,0 +1,34 @@
+{
+ "type": "object",
+ "properties": {
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "set_id": {"type": "string"},
+     "main": {"type": "string"},
+     "jobs": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+       "type": "object",
+       "properties": {
+        "text": {"type": "string"},
+        "relation": {"type": "string", "enum": ["related", "unrelated"]}
+       },
+       "required": ["text", "relation"],
+       "additionalProperties": false
+      }
+     },
+     "assign": {"type": "array", "items": {"enum": [0, 1, 2, 3, "unclear"]}},
+     "coherence": {"type": "string", "enum": ["coherent", "partial", "none"]}
+    },
+    "required": ["set_id", "main", "jobs", "assign", "coherence"],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": ["items"],
+ "additionalProperties": false
+}

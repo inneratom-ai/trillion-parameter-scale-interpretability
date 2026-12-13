@@ -1,0 +1,1020 @@
+{
+ "model": "Amazon-FMR/Ergo-bf16",
+ "revision": "173c7520f36aca27fd694aeb5835c42b1a182827",
+ "precision": "bf16",
+ "post_trained": true,
+ "instruct_only": true,
+ "params_total": 1105550933760,
+ "params_active": 57042042624,
+ "widths": {
+  "L": 64,
+  "R": 32768,
+  "S_mean": 8064.0,
+  "act_mean": 40832.0,
+  "all_mean": 1040768.0,
+  "act_total": 2613248,
+  "all_total": 66609152
+ },
+ "gate": {
+  "bits_per_byte": 0.6340135620257665,
+  "nats_per_token": 2.0035853730508566,
+  "bytes": 144753,
+  "predictions": 31750,
+  "limit": 0.9921864054223483,
+  "passed": true
+ },
+ "identity": {
+  "rel_diff_wrapped_vs_library": 0.0,
+  "k100_vs_intact": 0.0
+ },
+ "rows_batch": 32,
+ "batch_bound": [
+  {
+   "stream": "full",
+   "batch": 32,
+   "twin_batch": 8,
+   "positions": 31750,
+   "ce_max_abs_diff": 2.6824183482930506,
+   "ce_mean_diff": 0.00026576274836465075,
+   "top1_agree": 0.992755905511811,
+   "kept_equal": true,
+   "bit_identical": false
+  },
+  {
+   "stream": "row:K7.8_zero",
+   "batch": 32,
+   "twin_batch": 8,
+   "positions": 31750,
+   "ce_max_abs_diff": 1.7127462376794718,
+   "ce_mean_diff": 0.0007372028173806555,
+   "top1_agree": 0.9918425196850393,
+   "kept_equal": false,
+   "bit_identical": false
+  },
+  {
+   "stream": "row:Z_shared",
+   "batch": 32,
+   "twin_batch": 8,
+   "positions": 31750,
+   "ce_max_abs_diff": 12.294822661083897,
+   "ce_mean_diff": -0.004897947266584879,
+   "top1_agree": 0.9790551181102363,
+   "kept_equal": true,
+   "bit_identical": false
+  }
+ ],
+ "kf_expert_norm_live_share": null,
+ "crossings": {
+  "K_zero": {
+   "status": "crossed",
+   "share": 0.044651215848648146,
+   "ci": [
+    0.04401293862902853,
+    0.045325208863995964
+   ],
+   "count_per_token": 116684.70051404808,
+   "count_ci": [
+    115016.72384643156,
+    118446.01141341972
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "K_mean": {
+   "status": "beyond the grid",
+   "share": null,
+   "ci": [
+    Infinity,
+    Infinity
+   ],
+   "count_per_token": null,
+   "count_ci": [
+    Infinity,
+    Infinity
+   ],
+   "boot_beyond": 1.0,
+   "boot_not_crossed": 0.0
+  },
+  "Ku": {
+   "status": "crossed",
+   "share": 0.033997717455365915,
+   "ci": [
+    0.032246649883215385,
+    0.035688868200439795
+   ],
+   "count_per_token": 88844.46714480007,
+   "count_ci": [
+    84268.49331401284,
+    93263.86344706289
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "KE": {
+   "status": "crossed",
+   "share": 0.0489936536253194,
+   "ci": [
+    0.04620868116917193,
+    0.05484332550380889
+   ],
+   "count_per_token": 128032.56734905866,
+   "count_ci": [
+    120754.7436479762,
+    143319.21068617757
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "KR": {
+   "status": "not crossed",
+   "share": null,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "count_per_token": null,
+   "count_ci": [
+    0.0,
+    0.0
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.985
+  },
+  "KRu": {
+   "status": "crossed",
+   "share": 0.2196428363187907,
+   "ci": [
+    0.2173074623463086,
+    0.22155207181389494
+   ],
+   "count_per_token": 573981.2027244072,
+   "count_ci": [
+    567878.2913615663,
+    578970.5085635174
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "KS": {
+   "status": "crossed",
+   "share": 0.8126398987447295,
+   "ci": [
+    0.8120057682778757,
+    0.8141871318087117
+   ],
+   "count_per_token": 2123629.590114867,
+   "count_ci": [
+    2121972.4499406223,
+    2127672.893824852
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "KF": {
+   "status": "beyond the grid",
+   "share": null,
+   "ci": [
+    Infinity,
+    Infinity
+   ],
+   "count_per_token": null,
+   "count_ci": [
+    Infinity,
+    Infinity
+   ],
+   "boot_beyond": 1.0,
+   "boot_not_crossed": 0.0
+  }
+ },
+ "crossings_pos2": {
+  "K_zero": {
+   "status": "crossed",
+   "share": 0.04484586122842339,
+   "ci": [
+    0.044210653672761974,
+    0.04550904037653599
+   ],
+   "count_per_token": 117193.35716345497,
+   "count_ci": [
+    115533.40228903788,
+    118926.40874590192
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "K_mean": {
+   "status": "beyond the grid",
+   "share": null,
+   "ci": [
+    Infinity,
+    Infinity
+   ],
+   "count_per_token": null,
+   "count_ci": [
+    Infinity,
+    Infinity
+   ],
+   "boot_beyond": 1.0,
+   "boot_not_crossed": 0.0
+  },
+  "Ku": {
+   "status": "crossed",
+   "share": 0.0343608866751754,
+   "ci": [
+    0.03262500709362582,
+    0.03603524513219982
+   ],
+   "count_per_token": 89793.51838212876,
+   "count_ci": [
+    85257.23453740349,
+    94169.03227123091
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "KE": {
+   "status": "crossed",
+   "share": 0.04932721055551781,
+   "ci": [
+    0.04653675977622346,
+    0.05570905453790797
+   ],
+   "count_per_token": 128904.2343297858,
+   "count_ci": [
+    121612.0944116964,
+    145581.57535307892
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "KR": {
+   "status": "not crossed",
+   "share": null,
+   "ci": [
+    0.0,
+    0.21375809319991004
+   ],
+   "count_per_token": null,
+   "count_ci": [
+    0.0,
+    558602.9095384785
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.9595
+  },
+  "KRu": {
+   "status": "crossed",
+   "share": 0.22006551107710037,
+   "ci": [
+    0.21779539024541852,
+    0.22195785525297537
+   ],
+   "count_per_token": 575085.7566912104,
+   "count_ci": [
+    569153.3679680595,
+    580030.9213241274
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "KS": {
+   "status": "crossed",
+   "share": 0.8128268853588954,
+   "ci": [
+    0.8120535391383814,
+    0.814344965872302
+   ],
+   "count_per_token": 2124118.2325103628,
+   "count_ci": [
+    2122097.287046297,
+    2128085.3533758614
+   ],
+   "boot_beyond": 0.0,
+   "boot_not_crossed": 0.0
+  },
+  "KF": {
+   "status": "beyond the grid",
+   "share": null,
+   "ci": [
+    Infinity,
+    Infinity
+   ],
+   "count_per_token": null,
+   "count_ci": [
+    Infinity,
+    Infinity
+   ],
+   "boot_beyond": 1.0,
+   "boot_not_crossed": 0.0
+  }
+ },
+ "K_curve": {
+  "K10_zero": {
+   "share_active": 0.10000007,
+   "count_per_token": 261324.98,
+   "share_all_neurons": 0.003923259,
+   "ce_rise": 0.00048075827254567827,
+   "ce_rise_lo": 2.4673616563886114e-05,
+   "ce_rise_hi": 0.0009844282866047216,
+   "ce_rise_pos2": 0.0005035636852488423,
+   "ce_rise_lowmargin": 0.0005996729908350762,
+   "kl": 0.0026789298210227654,
+   "top1": 0.9787086614173228
+  },
+  "K12.5_zero": {
+   "share_active": 0.125,
+   "count_per_token": 326656.0,
+   "share_all_neurons": 0.004904071,
+   "ce_rise": -0.0001748526549915086,
+   "ce_rise_lo": -0.0006034460823081123,
+   "ce_rise_hi": 0.00025505464541808465,
+   "ce_rise_pos2": -0.00017588244933719466,
+   "ce_rise_lowmargin": -1.925211930631221e-05,
+   "kl": 0.0020441687375356596,
+   "top1": 0.982992125984252
+  },
+  "K15_zero": {
+   "share_active": 0.14999992,
+   "count_per_token": 391987.0,
+   "share_all_neurons": 0.005884882,
+   "ce_rise": -0.00013567209639697708,
+   "ce_rise_lo": -0.0005402262285031378,
+   "ce_rise_hi": 0.0002690368544624455,
+   "ce_rise_pos2": -0.00011939083931977734,
+   "ce_rise_lowmargin": 0.00013498014683799298,
+   "kl": 0.0017677816316767,
+   "top1": 0.9845354330708661
+  },
+  "K20_zero": {
+   "share_active": 0.20000014,
+   "count_per_token": 522649.97,
+   "share_all_neurons": 0.007846518,
+   "ce_rise": -0.00018090834800310596,
+   "ce_rise_lo": -0.0005130457898920859,
+   "ce_rise_hi": 0.000154999173108461,
+   "ce_rise_pos2": -0.00018606641329499407,
+   "ce_rise_lowmargin": -6.590739646283872e-05,
+   "kl": 0.0012900266407210007,
+   "top1": 0.9863937007874016
+  },
+  "K25_zero": {
+   "share_active": 0.25,
+   "count_per_token": 653312.0,
+   "share_all_neurons": 0.009808142,
+   "ce_rise": -0.00010313749902080005,
+   "ce_rise_lo": -0.00036802058227702883,
+   "ce_rise_hi": 0.0001535904358107576,
+   "ce_rise_pos2": -0.00010823648408953002,
+   "ce_rise_lowmargin": 9.644741148950864e-05,
+   "kl": 0.000982235786560006,
+   "top1": 0.9879055118110236
+  },
+  "K2_zero": {
+   "share_active": 0.019995041,
+   "count_per_token": 52252.0,
+   "share_all_neurons": 0.0007844568,
+   "ce_rise": 0.1542840653237132,
+   "ce_rise_lo": 0.14514204116451213,
+   "ce_rise_hi": 0.16411726254933012,
+   "ce_rise_pos2": 0.1579336911618916,
+   "ce_rise_lowmargin": 0.12636453004545833,
+   "kl": 0.3441937231361874,
+   "top1": 0.7534488188976378
+  },
+  "K30_zero": {
+   "share_active": 0.29999983,
+   "count_per_token": 783974.0,
+   "share_all_neurons": 0.011769764,
+   "ce_rise": -6.933667204789273e-05,
+   "ce_rise_lo": -0.00027443536383042755,
+   "ce_rise_hi": 0.00015161966623344902,
+   "ce_rise_pos2": -5.241236895481283e-05,
+   "ce_rise_lowmargin": -1.3377756935106788e-05,
+   "kl": 0.000544809787110751,
+   "top1": 0.9914015748031496
+  },
+  "K40_zero": {
+   "share_active": 0.3999999,
+   "count_per_token": 1045298.94,
+   "share_all_neurons": 0.015693022,
+   "ce_rise": -2.338779580746131e-05,
+   "ce_rise_lo": -0.0002202949967688994,
+   "ce_rise_hi": 0.0001848238903412458,
+   "ce_rise_pos2": -2.2927720305099264e-05,
+   "ce_rise_lowmargin": -8.284832564819933e-05,
+   "kl": 0.0004916123246703903,
+   "top1": 0.9918425196850393
+  },
+  "K50_zero": {
+   "share_active": 0.5,
+   "count_per_token": 1306624.0,
+   "share_all_neurons": 0.019616283,
+   "ce_rise": -8.819976349916381e-05,
+   "ce_rise_lo": -0.0002131708225378004,
+   "ce_rise_hi": 3.907465728980597e-05,
+   "ce_rise_pos2": -9.284135211717892e-05,
+   "ce_rise_lowmargin": 6.16389052525701e-05,
+   "kl": 0.00022366877044995365,
+   "top1": 0.994236220472441
+  },
+  "K5_zero": {
+   "share_active": 0.049999848,
+   "count_per_token": 130662.0,
+   "share_all_neurons": 0.0019616224,
+   "ce_rise": 0.0113568695775359,
+   "ce_rise_lo": 0.009615696446039657,
+   "ce_rise_hi": 0.013181728567076112,
+   "ce_rise_pos2": 0.011635003689060897,
+   "ce_rise_lowmargin": 0.011575503750932858,
+   "kl": 0.026785996163838484,
+   "top1": 0.929511811023622
+  },
+  "K7.8_zero": {
+   "share_active": 0.07800292,
+   "count_per_token": 203840.98,
+   "share_all_neurons": 0.003060255,
+   "ce_rise": 0.0017991032457405076,
+   "ce_rise_lo": 0.0011121531774598292,
+   "ce_rise_hi": 0.002514618581317629,
+   "ce_rise_pos2": 0.0018581365799401617,
+   "ce_rise_lowmargin": 0.0018315301494726821,
+   "kl": 0.005160799193341409,
+   "top1": 0.9705511811023622
+  }
+ },
+ "GF2560": {
+  "share_active": 0.26018807,
+  "count_per_token": 679936.0,
+  "share_all_neurons": 0.010207847,
+  "ce_rise": -3.7332503146525475e-05,
+  "ce_rise_lo": -0.00048788596357129954,
+  "ce_rise_hi": 0.000442417284891361,
+  "ce_rise_pos2": -2.604132229455658e-05,
+  "ce_rise_lowmargin": 0.00015460472844464057,
+  "kl": 0.0023383002827102738,
+  "top1": 0.9814173228346457
+ },
+ "Z": {
+  "Z_routed": {
+   "share_active": 0.21003135,
+   "count_per_token": 548864.0,
+   "share_all_neurons": 0.008240069,
+   "ce_rise": 3.2297249116870006,
+   "ce_rise_lo": 3.1156023399710504,
+   "ce_rise_hi": 3.35261429689385,
+   "ce_rise_pos2": 3.3058239258543924,
+   "ce_rise_lowmargin": 1.900357702887789,
+   "kl": 6.511013849064201,
+   "top1": 0.06466141732283465
+  },
+  "Z_shared": {
+   "share_active": 0.8025078,
+   "count_per_token": 2097152.0,
+   "share_all_neurons": 0.031484444,
+   "ce_rise": 3.667757729023516,
+   "ce_rise_lo": 3.5039618270601194,
+   "ce_rise_hi": 3.857129094010591,
+   "ce_rise_pos2": 3.7541595539373604,
+   "ce_rise_lowmargin": 2.074793208847813,
+   "kl": 7.4122622095355535,
+   "top1": 0.13902362204724408
+  },
+  "Z_both": {
+   "share_active": 0.012539185,
+   "count_per_token": 32768.0,
+   "share_all_neurons": 0.00049194443,
+   "ce_rise": 14.851754038423557,
+   "ce_rise_lo": 14.203351265556401,
+   "ce_rise_hi": 15.545807554845023,
+   "ce_rise_pos2": 15.201625233881376,
+   "ce_rise_lowmargin": 9.42313080703033,
+   "kl": 29.7938974519782,
+   "top1": 0.01779527559055118
+  }
+ },
+ "shared_accounting": {
+  "KR_routed_part_share": null,
+  "KS_shared_part_share": 0.05130361427886837,
+  "KE7_8": {
+   "share_active": 0.07800292,
+   "count_per_token": 203840.98,
+   "share_all_neurons": 0.003060255,
+   "ce_rise": 0.010560109418409347,
+   "ce_rise_lo": 0.007215686133883015,
+   "ce_rise_hi": 0.014106688473613627,
+   "ce_rise_pos2": 0.01080448988551641,
+   "ce_rise_lowmargin": 0.005476995364491755,
+   "kl": 0.04613192630922699,
+   "top1": 0.9173543307086615
+  },
+  "K7_8_zero": {
+   "share_active": 0.07800292,
+   "count_per_token": 203840.98,
+   "share_all_neurons": 0.003060255,
+   "ce_rise": 0.0017991032457405076,
+   "ce_rise_lo": 0.0011121531774598292,
+   "ce_rise_hi": 0.002514618581317629,
+   "ce_rise_pos2": 0.0018581365799401617,
+   "ce_rise_lowmargin": 0.0018315301494726821,
+   "kl": 0.005160799193341409,
+   "top1": 0.9705511811023622
+  }
+ },
+ "band": {
+  "GB_q10": {
+   "share_active": 0.9601451,
+   "count_per_token": 2509097.2,
+   "share_all_neurons": 0.03766896,
+   "ce_rise": 0.05184406944787612,
+   "ce_rise_lo": 0.04743209071393317,
+   "ce_rise_hi": 0.056425827152277286,
+   "ce_rise_pos2": 0.053069655988723596,
+   "ce_rise_lowmargin": 0.025713098077444485,
+   "kl": 0.13368830122945655,
+   "top1": 0.8621102362204724
+  },
+  "GB_q25": {
+   "share_active": 0.98547554,
+   "count_per_token": 2575292.0,
+   "share_all_neurons": 0.038662735,
+   "ce_rise": 0.02875374624756666,
+   "ce_rise_lo": 0.025302755191427995,
+   "ce_rise_hi": 0.03210131661538207,
+   "ce_rise_pos2": 0.029432775827919144,
+   "ce_rise_lowmargin": 0.012862595684097755,
+   "kl": 0.08104585430037979,
+   "top1": 0.9051023622047244
+  },
+  "GB_q3": {
+   "share_active": 0.9283846,
+   "count_per_token": 2426099.2,
+   "share_all_neurons": 0.036422912,
+   "ce_rise": 0.13367510384427517,
+   "ce_rise_lo": 0.1258342720010488,
+   "ce_rise_hi": 0.14192672935442463,
+   "ce_rise_pos2": 0.1368225570437014,
+   "ce_rise_lowmargin": 0.08346243708529455,
+   "kl": 0.3057311651457572,
+   "top1": 0.7383937007874016
+  },
+  "GB_q5": {
+   "share_active": 0.94079244,
+   "count_per_token": 2458524.0,
+   "share_all_neurons": 0.036909703,
+   "ce_rise": 0.09201900569359656,
+   "ce_rise_lo": 0.08576012633512042,
+   "ce_rise_hi": 0.09801670917191685,
+   "ce_rise_pos2": 0.09420956280474613,
+   "ce_rise_lowmargin": 0.05363767237648309,
+   "kl": 0.21662218760143667,
+   "top1": 0.793511811023622
+  },
+  "GBr_q10": {
+   "share_active": 0.9798657,
+   "count_per_token": 2560632.0,
+   "share_all_neurons": 0.038442645,
+   "ce_rise": 0.0023280577311608486,
+   "ce_rise_lo": 0.00013899562996133596,
+   "ce_rise_hi": 0.00446315190352764,
+   "ce_rise_pos2": 0.0024068905066934043,
+   "ce_rise_lowmargin": 0.0016008292095543997,
+   "kl": 0.039916634913870035,
+   "top1": 0.9191181102362205
+  },
+  "GBr_q25": {
+   "share_active": 0.99512386,
+   "count_per_token": 2600505.5,
+   "share_all_neurons": 0.039041266,
+   "ce_rise": 3.354104103236999e-05,
+   "ce_rise_lo": -0.0016635067985112384,
+   "ce_rise_hi": 0.0016965008035805251,
+   "ce_rise_pos2": 3.136773512135704e-05,
+   "ce_rise_lowmargin": 0.0004190069056491108,
+   "kl": 0.02874196985943395,
+   "top1": 0.932
+  },
+  "GBr_q3": {
+   "share_active": 0.95592374,
+   "count_per_token": 2498065.8,
+   "share_all_neurons": 0.03750334,
+   "ce_rise": 0.020269797481806684,
+   "ce_rise_lo": 0.017285971151917545,
+   "ce_rise_hi": 0.02344884253250057,
+   "ce_rise_pos2": 0.020768424513827544,
+   "ce_rise_lowmargin": 0.016391104866691597,
+   "kl": 0.07420608545305618,
+   "top1": 0.8806614173228346
+  },
+  "GBr_q5": {
+   "share_active": 0.9652847,
+   "count_per_token": 2522528.2,
+   "share_all_neurons": 0.037870597,
+   "ce_rise": 0.00984880392490406,
+   "ce_rise_lo": 0.007271672858065514,
+   "ce_rise_hi": 0.012438928398424753,
+   "ce_rise_pos2": 0.01009083699382396,
+   "ce_rise_lowmargin": 0.007088279748965087,
+   "kl": 0.050726141859016645,
+   "top1": 0.9048818897637795
+  }
+ },
+ "controls": {
+  "B7.8": {
+   "share_active": 0.07800292,
+   "count_per_token": 203840.98,
+   "share_all_neurons": 0.003060255,
+   "ce_rise": 15.759445264060105,
+   "ce_rise_lo": 15.037796508081627,
+   "ce_rise_hi": 16.504852215219852,
+   "ce_rise_pos2": 16.13070072621312,
+   "ce_rise_lowmargin": 9.988876487424982,
+   "kl": 31.498444120921913,
+   "top1": 0.019748031496062992
+  },
+  "R1_7.8": {
+   "share_active": 0.07800292,
+   "count_per_token": 203840.98,
+   "share_all_neurons": 0.003060255,
+   "ce_rise": 8.294907021554446,
+   "ce_rise_lo": 8.012327285284973,
+   "ce_rise_hi": 8.606157816530757,
+   "ce_rise_pos2": 8.4903222619665,
+   "ce_rise_lowmargin": 5.151818053092568,
+   "kl": 16.622841065263106,
+   "top1": 0.02793700787401575
+  },
+  "R2_7.8": {
+   "share_active": 0.07800292,
+   "count_per_token": 203840.98,
+   "share_all_neurons": 0.003060255,
+   "ce_rise": 8.352363010508803,
+   "ce_rise_lo": 8.071660954195838,
+   "ce_rise_hi": 8.661876873017677,
+   "ce_rise_pos2": 8.549138422875142,
+   "ce_rise_lowmargin": 5.207356217206921,
+   "kl": 16.73645048419938,
+   "top1": 0.02825196850393701
+  },
+  "R3_7.8": {
+   "share_active": 0.07800292,
+   "count_per_token": 203840.98,
+   "share_all_neurons": 0.003060255,
+   "ce_rise": 8.36221129306707,
+   "ce_rise_lo": 8.087893151133322,
+   "ce_rise_hi": 8.664021881504766,
+   "ce_rise_pos2": 8.559216826107994,
+   "ce_rise_lowmargin": 5.188951657783697,
+   "kl": 16.774257148986642,
+   "top1": 0.02611023622047244
+  }
+ },
+ "top_p": {
+  "TP0.5": {
+   "share_active": 0.006918965,
+   "count_per_token": 18080.97,
+   "share_all_neurons": 0.00027144875,
+   "ce_rise": 0.6669407174910071,
+   "ce_rise_lo": 0.6357875222675926,
+   "ce_rise_hi": 0.7011659167817763,
+   "ce_rise_pos2": 0.6826507637782744,
+   "ce_rise_lowmargin": 0.4588688853735332,
+   "kl": 1.416183789176085,
+   "top1": 0.4877795275590551
+  },
+  "TP0.7": {
+   "share_active": 0.013959385,
+   "count_per_token": 36479.336,
+   "share_all_neurons": 0.0005476625,
+   "ce_rise": 0.19794495484737973,
+   "ce_rise_lo": 0.18660746997908273,
+   "ce_rise_hi": 0.21010512250308655,
+   "ce_rise_pos2": 0.20260929267657812,
+   "ce_rise_lowmargin": 0.1610235497151722,
+   "kl": 0.4328274969824681,
+   "top1": 0.7133858267716535
+  },
+  "TP0.8": {
+   "share_active": 0.019829804,
+   "count_per_token": 51820.195,
+   "share_all_neurons": 0.0007779741,
+   "ce_rise": 0.08210853733051993,
+   "ce_rise_lo": 0.07616913857161367,
+   "ce_rise_hi": 0.08858257056310292,
+   "ce_rise_pos2": 0.0840511841386673,
+   "ce_rise_lowmargin": 0.07102182403969914,
+   "kl": 0.18150210809193776,
+   "top1": 0.8139212598425197
+  },
+  "TP0.9": {
+   "share_active": 0.029985046,
+   "count_per_token": 78358.36,
+   "share_all_neurons": 0.0011763903,
+   "ce_rise": 0.02372865308211769,
+   "ce_rise_lo": 0.020837026088809107,
+   "ce_rise_hi": 0.02673981509434875,
+   "ce_rise_pos2": 0.02430473303116054,
+   "ce_rise_lowmargin": 0.02135536210708522,
+   "kl": 0.053689136782724446,
+   "top1": 0.9004724409448819
+  },
+  "TP0.95": {
+   "share_active": 0.03981727,
+   "count_per_token": 104052.4,
+   "share_all_neurons": 0.0015621337,
+   "ce_rise": 0.008376398855544975,
+   "ce_rise_lo": 0.006697090886411239,
+   "ce_rise_hi": 0.010238696650090029,
+   "ce_rise_pos2": 0.008590507134665026,
+   "ce_rise_lowmargin": 0.007526017645768768,
+   "kl": 0.018701633731489985,
+   "top1": 0.9404724409448819
+  },
+  "TP0.99": {
+   "share_active": 0.059294906,
+   "count_per_token": 154952.3,
+   "share_all_neurons": 0.0023262913,
+   "ce_rise": 0.0010693817105191794,
+   "ce_rise_lo": 0.0005134371015047545,
+   "ce_rise_hi": 0.001685961226594035,
+   "ce_rise_pos2": 0.0010794237347229174,
+   "ce_rise_lowmargin": 0.0009654952216477941,
+   "kl": 0.0035890223612438108,
+   "top1": 0.9752440944881889
+  }
+ },
+ "KF": {
+  "KF20": {
+   "share_active": 0.20000014,
+   "count_per_token": 522649.97,
+   "share_all_neurons": 0.007846518,
+   "ce_rise": 0.17463436935510535,
+   "ce_rise_lo": 0.14953574613776355,
+   "ce_rise_hi": 0.20303722828407444,
+   "ce_rise_pos2": 0.16926572068867318,
+   "ce_rise_lowmargin": 0.0780916995506622,
+   "kl": 0.3584888542270409,
+   "top1": 0.9046299212598425
+  },
+  "KF25": {
+   "share_active": 0.25,
+   "count_per_token": 653312.0,
+   "share_all_neurons": 0.009808142,
+   "ce_rise": 0.17530412276946916,
+   "ce_rise_lo": 0.1474426017759236,
+   "ce_rise_hi": 0.20642789485879653,
+   "ce_rise_pos2": 0.1698554501727929,
+   "ce_rise_lowmargin": 0.07920601571809471,
+   "kl": 0.3630873460103753,
+   "top1": 0.8986456692913386
+  },
+  "KF30": {
+   "share_active": 0.29999983,
+   "count_per_token": 783974.0,
+   "share_all_neurons": 0.011769764,
+   "ce_rise": 0.17213291031170774,
+   "ce_rise_lo": 0.14633187778117418,
+   "ce_rise_hi": 0.2021380502350243,
+   "ce_rise_pos2": 0.16786480093202627,
+   "ce_rise_lowmargin": 0.08145703456286157,
+   "kl": 0.35705240536971083,
+   "top1": 0.9015748031496063
+  },
+  "KF40": {
+   "share_active": 0.3999999,
+   "count_per_token": 1045298.94,
+   "share_all_neurons": 0.015693022,
+   "ce_rise": 0.1796952369671021,
+   "ce_rise_lo": 0.15133986293444956,
+   "ce_rise_hi": 0.21224113601702466,
+   "ce_rise_pos2": 0.17442367669782266,
+   "ce_rise_lowmargin": 0.0849352510905026,
+   "kl": 0.3710979835826176,
+   "top1": 0.9000629921259843
+  },
+  "KF7.8": {
+   "share_active": 0.07800292,
+   "count_per_token": 203840.98,
+   "share_all_neurons": 0.003060255,
+   "ce_rise": 0.28457833527904697,
+   "ce_rise_lo": 0.24497733874412697,
+   "ce_rise_hi": 0.32733725652587675,
+   "ce_rise_pos2": 0.2820126296174721,
+   "ce_rise_lowmargin": 0.15328522962755553,
+   "kl": 0.578396316807595,
+   "top1": 0.8421732283464567
+  }
+ },
+ "not_computed": {
+  "section6_selectivity": "needs units.npz from the large pack (pod_packs/m28_20261207b), not fetched",
+  "router_controls": "needs router/ from the large pack, not fetched"
+ },
+ "published_shared_accounting": {
+  "Qwen/Qwen3.6-35B-A3B": {
+   "KR_routed_part_share": 0.08705574999999999,
+   "KS_shared_part_share": 0.15932800000000036
+  },
+  "Qwen/Qwen1.5-MoE-A2.7B": {
+   "KR_routed_part_share": 0.09448600000000001,
+   "KS_shared_part_share": 0.18915600000000007
+  }
+ },
+ "mistral_large_4": {
+  "source": "sparsity/mistral_large_4/part1_m4.json",
+  "crossings": {
+   "K_zero": {
+    "status": "crossed",
+    "share": 0.12309513061179686,
+    "ci": [
+     0.11601580783829672,
+     0.13143579713135548
+    ],
+    "count_per_token": 271510.4372099179,
+    "count_ci": [
+     255895.60328569973,
+     289907.41198944225
+    ]
+   },
+   "K_mean": {
+    "status": "crossed",
+    "share": 0.18410360023944886,
+    "ci": [
+     0.12511045053913386,
+     0.3081578237290685
+    ],
+    "count_per_token": 406076.5746337514,
+    "count_ci": [
+     275955.6203123654,
+     679702.4791679116
+    ]
+   },
+   "Ku": {
+    "status": "crossed",
+    "share": 0.2192745670034991,
+    "ci": [
+     0.207103060322825,
+     0.23119020793964984
+    ],
+    "count_per_token": 483653.03534134995,
+    "count_ci": [
+     456806.3917418138,
+     509935.31689165387
+    ]
+   },
+   "KE": {
+    "status": "crossed",
+    "share": 0.24730377368225342,
+    "ci": [
+     0.23696582888865267,
+     0.25883913711060375
+    ],
+    "count_per_token": 545476.9443958517,
+    "count_ci": [
+     522674.58091638563,
+     570920.4493683103
+    ]
+   },
+   "KR": {
+    "status": "crossed",
+    "share": 0.24310497486363736,
+    "ci": [
+     0.23700774980317382,
+     0.24951875118888367
+    ],
+    "count_per_token": 536215.6706368255,
+    "count_ci": [
+     522767.04570986127,
+     550362.511422316
+    ]
+   },
+   "KRu": {
+    "status": "crossed",
+    "share": 0.2695295152356257,
+    "ci": [
+     0.26036776025873204,
+     0.2781267373553921
+    ],
+    "count_per_token": 594500.1736371587,
+    "count_ci": [
+     574292.1273316442,
+     613463.032077839
+    ]
+   },
+   "KS": {
+    "status": "crossed",
+    "share": 0.8475369285488705,
+    "ci": [
+     0.8455367479046662,
+     0.8494340079150323
+    ],
+    "count_per_token": 1869408.8131525295,
+    "count_ci": [
+     1864997.0227063305,
+     1873593.193522155
+    ]
+   }
+  },
+  "GF1920": {
+   "share_active": 0.26044568,
+   "count_per_token": 574464.0,
+   "share_all_neurons": 0.010204081,
+   "ce_rise": 0.01683819282253185,
+   "ce_rise_lo": 0.012843497107628554,
+   "ce_rise_hi": 0.020848581367862273,
+   "ce_rise_pos2": 0.01767976718557418,
+   "ce_rise_lowmargin": 0.02037662778747862,
+   "kl": 0.1276230790336752,
+   "top1": 0.8486299212598425
+  },
+  "Z": {
+   "Z_routed": {
+    "share_active": 0.20891365,
+    "count_per_token": 460800.0,
+    "share_all_neurons": 0.008185092,
+    "ce_rise": 2.0301564797277867,
+    "ce_rise_lo": 1.949555969027276,
+    "ce_rise_hi": 2.1102280451344315,
+    "ce_rise_pos2": 2.126956072875275,
+    "ce_rise_lowmargin": 1.1509855254757828,
+    "kl": 5.284222276691622,
+    "top1": 0.16308661417322834
+   },
+   "Z_shared": {
+    "share_active": 0.80222845,
+    "count_per_token": 1769472.0,
+    "share_all_neurons": 0.031430755,
+    "ce_rise": 2.846361197417596,
+    "ce_rise_lo": 2.759037793889805,
+    "ce_rise_hi": 2.9382881989128924,
+    "ce_rise_pos2": 2.981977988020882,
+    "ce_rise_lowmargin": 1.8044206199160064,
+    "kl": 7.316934581216661,
+    "top1": 0.11949606299212598
+   },
+   "Z_both": {
+    "share_active": 0.011142062,
+    "count_per_token": 24576.0,
+    "share_all_neurons": 0.00043653828,
+    "ce_rise": 5.757921291939939,
+    "ce_rise_lo": 5.5814418427876005,
+    "ce_rise_hi": 5.938961565298574,
+    "ce_rise_pos2": 6.032354255778438,
+    "ce_rise_lowmargin": 3.500128781077004,
+    "kl": 14.430615280951825,
+    "top1": 0.007590551181102362
+   }
+  },
+  "shared_accounting": {
+   "KR_routed_part_share": 0.056509326305714626,
+   "KS_shared_part_share": 0.2290951739302047
+  },
+  "KE7_8": 0.17947026371502628,
+  "band": {
+   "GB_q10": 0.048322693608041645,
+   "GB_q25": 0.0026318099508582105,
+   "GB_q3": 0.575114566496093,
+   "GB_q5": 0.22575445732498012,
+   "GBr_q10": -0.005823654634497077,
+   "GBr_q25": -0.00030454676825719673,
+   "GBr_q3": 0.011068126224077268,
+   "GBr_q5": -0.0014501281037210267
+  },
+  "controls": {
+   "B7.8": 5.744108670634642,
+   "R1_7.8": 5.6515625889709105,
+   "R2_7.8": 5.639434084775474,
+   "R3_7.8": 5.611455915743084
+  },
+  "top_p": {
+   "TP0.5": [
+    0.0974919866579338,
+    0.08538453
+   ],
+   "TP0.7": [
+    0.022392908328562777,
+    0.19342601
+   ],
+   "TP0.8": [
+    0.004172363740141183,
+    0.2851203
+   ],
+   "TP0.9": [
+    -0.00019276239282894903,
+    0.43452045
+   ],
+   "TP0.95": [
+    -0.00024374693726969543,
+    0.56278473
+   ],
+   "TP0.99": [
+    -0.00017573571146833888,
+    0.7708589
+   ]
+  }
+ },
+ "placement": {
+  "share_rank_of_24": 1,
+  "count_rank_of_24": 10,
+  "share_rank_of_25_with_mistral": 1,
+  "count_rank_of_25_with_mistral": 11
+ }
+}

@@ -1,0 +1,11 @@
+Do not use any tool except the structured output tool; everything you need is below.
+
+Below are numbered sets of short text excerpts. Each set comes from one hidden unit of a language model, and every set in this list comes from a different unit, so judge each set on its own. In every excerpt the unit fires strongly on the token marked [[like this]]. The symbol ⏎ stands for a line break. Excerpts are cut from longer texts and may start or end mid-word.
+
+For each set, read all of its excerpts and describe what the unit responds to:
+- main: the main job, the pattern that covers the most excerpts, in at most 30 words. Be specific: the token, its meaning or role, and any context that matters.
+- jobs: up to 3 further jobs, only for excerpts that the main job does not cover. Each has text (at most 15 words) and relation: "related" if it is a variant or offshoot of the main job, "unrelated" if it is a different meaning. Use an empty list when the main job covers everything.
+- assign: one entry per excerpt, in the order shown: 0 for the main job, 1, 2 or 3 for that further job (its position in your jobs list), or "unclear" if the excerpt fits none of them. It must have exactly as many entries as the set has excerpts.
+- coherence: "coherent" if one clear pattern covers the set, "partial" if a clear pattern covers only part of it, "none" if you see no clear pattern.
+
+Return one item per set, in the order given, with set_id copied exactly.

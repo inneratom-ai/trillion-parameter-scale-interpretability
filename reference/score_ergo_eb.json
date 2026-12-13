@@ -1,0 +1,75 @@
+{
+ "study": "Ergo Part 2",
+ "model": "m28/m28",
+ "B": 2000,
+ "ci": "95 % percentile",
+ "note": "E1 used the whole pool; the median labelled routed population was 252,796 (short of 320,000), so the E1 arms sit\nat about 0.127 / 1.27 / 6.3 %, not 0.1 / 1 / 5 %. The key's realised_depth column is summarised beside every E1 level.",
+ "base": {
+  "label_files": [
+   "labels_prod-EB.jsonl"
+  ],
+  "items": 410,
+  "labelled": 410,
+  "by_kind": {
+   "routed": {
+    "poles": 151,
+    "labelled": 151,
+    "median_cut_depth": 0.0277777777777777,
+    "one": {
+     "n": 151,
+     "pt": 0.3668032786885245,
+     "ci": [
+      0.2902165300546448,
+      0.4406058743169398
+     ]
+    },
+    "gf": {
+     "n": 151,
+     "pt": 0.4222677595628415,
+     "ci": [
+      0.3400252732240437,
+      0.5003299180327869
+     ]
+    },
+    "none_share": 0.1986754966887417,
+    "by_third": {
+     "0": 0.47540983606557374,
+     "1": 0.3,
+     "2": 0.325
+    }
+   },
+   "shared": {
+    "poles": 159,
+    "labelled": 159,
+    "median_cut_depth": 0.0010030593309594263,
+    "one": {
+     "n": 159,
+     "pt": 0.27499047074518773,
+     "ci": [
+      0.2022844006098723,
+      0.3448409805603201
+     ]
+    },
+    "gf": {
+     "n": 159,
+     "pt": 0.43396226415094336,
+     "ci": [
+      0.35622129311987805,
+      0.5134732942633885
+     ]
+    },
+    "none_share": 0.4025157232704403,
+    "by_third": {
+     "0": 0.375,
+     "1": 0.20754716981132076,
+     "2": 0.24242424242424243
+    }
+   }
+  },
+  "C2b": {
+   "n": 100,
+   "one": 0.21,
+   "gf": 0.34
+  }
+ }
+}
